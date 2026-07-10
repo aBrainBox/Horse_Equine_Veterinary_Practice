@@ -232,7 +232,19 @@
     </section>
 
     <!-- What To Do Before Vet Arrival -->
-    <section class="section-padding" style="background: var(--bg-light);">
+    <style>
+        @media (max-width: 768px) {
+            #emergency-action-section .reveal > h2,
+            #emergency-action-section .reveal > p.mb-2 {
+                text-align: center;
+            }
+            #emergency-action-section .reveal > img {
+                margin: 0 auto;
+                display: block;
+            }
+        }
+    </style>
+    <section id="emergency-action-section" class="section-padding" style="background: var(--bg-light);">
         <div class="container grid-2 align-items-center">
             <div class="reveal">
                 <h2>What To Do Before We Arrive</h2>

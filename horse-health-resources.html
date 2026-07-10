@@ -310,7 +310,19 @@
     </script>
 
     <!-- Nutrition & Feeding Resources (4 Cards) -->
-    <section class="section-padding" style="background: var(--bg-light);">
+    <style>
+        @media (max-width: 768px) {
+            #nutrition-resources-section .glass-card {
+                display: flex;
+                flex-direction: column;
+                height: 100%;
+            }
+            #nutrition-resources-section .glass-card .btn {
+                margin-top: auto;
+            }
+        }
+    </style>
+    <section id="nutrition-resources-section" class="section-padding" style="background: var(--bg-light);">
         <div class="container text-center reveal">
             <h2>Nutrition & Feeding Resources</h2>
             <p class="mb-3">Fueling performance and maintaining condition safely.</p>
