@@ -41,7 +41,7 @@
     </nav>
 
     <!-- Coverage Hero -->
-    <header class="hero" style="min-height: 60vh; padding-top: 100px; background: var(--primary);">
+    <header class="hero" style="min-height: 60vh; padding-top: 100px; background: linear-gradient(rgba(30, 58, 95, 0.8), rgba(30, 58, 95, 0.8)), url('assets/images/mobile_vet_unit_1782131451532.png') center 60%/cover no-repeat;">
         <div class="container text-center reveal">
             <h1 style="color: white;">Mobile Veterinary Coverage</h1>
             <p style="color: white; font-size: 1.25rem; max-width: 700px; margin: 0 auto;">Bringing premium equine veterinary care directly to your stable, pasture, or equestrian center across the entire region.</p>
@@ -86,7 +86,7 @@
                     right: -20px;
                     background: var(--secondary);
                     color: white;
-                    padding: 1.5rem;
+                    padding: 1rem;
                     border-radius: var(--radius);
                     box-shadow: 0 15px 35px rgba(0,0,0,0.25);
                     transform: translateZ(60px);
@@ -113,10 +113,10 @@
             
             <div class="split-3d-section">
                 <div class="split-image-container">
-                    <img src="assets/images/mobile_vet_unit_1782131451532.png" alt="Mobile Vet Clinic" class="main-3d-image">
+                    <img src="assets/images/Fully Equipped Vehicles.png" alt="Mobile Vet Clinic" class="main-3d-image">
                     <div class="floating-badge">
-                        <h3 style="margin: 0; font-size: 2.2rem; color: white;">100+</h3>
-                        <p style="margin: 0; font-size: 0.95rem; font-weight: bold;">Miles Radius Covered</p>
+                        <h3 style="margin: 0; font-size: 1.8rem; color: white;">100+</h3>
+                        <p style="margin: 0; font-size: 0.85rem; font-weight: bold;">Miles Radius Covered</p>
                     </div>
                 </div>
                 <div class="split-content">
@@ -192,12 +192,19 @@
     </section>
 
     <!-- Mobile Vet Unit Information -->
+    <style>
+        @media (max-width: 768px) {
+            .mobile-center-img-wrapper { display: flex; justify-content: center; width: 100%; }
+            .mobile-center-text-wrapper { text-align: center; }
+            .mobile-center-text-wrapper ul { display: inline-block; text-align: left; margin-top: 1rem; }
+        }
+    </style>
     <section class="section-padding" style="background: var(--primary); color: white;">
         <div class="container grid-2 align-items-center">
-            <div class="reveal">
-                <img src="assets/images/mobile_vet_unit_1782131451532.png" alt="Mobile Vet Clinic" style="border-radius: var(--radius); box-shadow: var(--shadow-lg);" loading="lazy">
+            <div class="reveal mobile-center-img-wrapper">
+                <img src="assets/images/State-of-the-Art Mobile Clinics.png" alt="Mobile Vet Clinic" style="border-radius: var(--radius); box-shadow: var(--shadow-lg);" loading="lazy">
             </div>
-            <div class="reveal">
+            <div class="reveal mobile-center-text-wrapper">
                 <h2 style="color: white;">State-of-the-Art Mobile Clinics</h2>
                 <p style="color: rgba(255,255,255,0.8); margin-bottom: 2rem;">Our vehicles are more than just transport; they are fully equipped hospitals on wheels. We bring the clinic to your barn door, ensuring immediate and comprehensive care.</p>
                 <ul style="color: white;">
